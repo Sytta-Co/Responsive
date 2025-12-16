@@ -231,46 +231,53 @@ a:hover {
 }
 
 @media (min-width: 768px) {
-    .cabecera {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 1.5rem 2rem;
-    }
+  .cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  background-color: rgba(7, 32, 131, 0.05); /* Azul muy claro/casi transparente */
+}
 
-    .navegador {
-        margin-top: 0;
-    }
+.navegador {
+ margin-top: 0;
+}
+.lista-nav {
+flex-direction: row;
+ }
 
-    .lista-nav {
-        flex-direction: row;
-    }
-    
-    .seccion-titulo {
-        text-align: left;
-    }
-    
-    .grid-album, .grid-eras {
-        flex-direction: row;
-        flex-wrap: wrap;
-        justify-content: space-between;
-    }
-    
-    .tarjeta-album, .tarjeta-era {
-        width: calc(50% - 10px);
-    }
+.seccion-titulo {
+text-align: left;
+}
+
+.grid-album, .grid-eras {
+ flex-direction: row;
+flex-wrap: wrap;
+justify-content: space-between;
+        background-color: var(--color-fondo-principal); 
+        padding: 1.5rem;
+}
+
+.tarjeta-album, .tarjeta-era {
+ width: calc(50% - 10px);
+        background-color: #ffffff;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        padding: 1rem;
+}
 }
 
 @media (min-width: 1024px) {
-    .titulo {
-        font-size: 3.5rem;
-    }
-    
-    .seccion {
-        padding: 4rem 10%;
-    }
+.titulo {
+font-size: 3.5rem;
+}
 
-    .tarjeta-album {
-        width: calc(33.333% - 15px);
-    }
+.seccion {
+    padding: 4rem 10%;
+      background-color: rgba(248, 91, 26, 0.02);
+}
+
+.tarjeta-album {
+  width: calc(33.333% - 15px);
+        background-color: #ffffff;}
 }
